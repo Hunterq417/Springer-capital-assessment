@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#0a0a0a] text-[#fafafa] font-sans antialiased;
+  }
+}
+
+@theme {
+  --color-background: #0a0a0a;
+  --color-surface: #111111;
+  --color-surface-muted: #171717;
+  --color-border: #262626;
+  --color-muted: #737373;
+}
+
